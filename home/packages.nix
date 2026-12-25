@@ -82,5 +82,7 @@
     pkgs.gradle
     pkgs.jdk
     pkgs.tailscale
+    pkgs.yarn
+    pkgs.duckdb
   ];
 }
