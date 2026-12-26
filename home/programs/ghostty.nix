@@ -9,7 +9,7 @@
     # 行間を少し広げてモダンにする
     adjust-cell-height = 10%
     # フォントファミリー
-    font-family = "UDEV Gothic NF"
+    font-family = "HackGen Console NF"
 
     # テーマ
     theme = Espresso Libre
